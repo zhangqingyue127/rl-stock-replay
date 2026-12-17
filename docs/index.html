@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>强化学习选股 · 交易回放</title>
+<link rel="stylesheet" href="theme.css"><style>.grid{grid-template-columns:repeat(4,1fr)}.item b{font:600 clamp(23px,3vw,36px) system-ui}.item small{margin:0 0 6px}h2{font-size:21px;margin:0}#chart,#detail{height:320px}@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}article,.item{padding:12px}#chart{height:280px}}</style>
+<main><header><strong>FIXED 10   /   V5</strong><a href="https://github.com/zhangqingyue127/rl-stock-replay">GitHub ↗</a></header>
+<h1>强化学习选股 · 交易回放</h1><p>回放固定策略的逐日净值与模拟成交。切换视图查看回撤，或检查每日持仓数量。</p><header><span id="period"></span><select id="scope" aria-label="切换分析视图"></select></header>
+<section class="grid" id="stats"></section><article><h2 id="headline"></h2><div id="chart"></div></article>
+<article><h2 id="sub"></h2><div id="detail"></div><p>来源为 v5 fixed10 交接验证中的 nav.csv 和 trades.csv。仅验证 2025 年 1 月短窗执行，未重新训练，不能据此推断长期样本外收益。</p></article><footer>历史研究快照 · 仅供方法展示</footer></main>
+<script src="echarts.min.js"></script><script src="data.js"></script><script src="panel.js"></script></html>
