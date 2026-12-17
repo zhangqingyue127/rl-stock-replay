@@ -1,7 +1,8 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>强化学习选股 · 交易回放</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>强化学习选股 · V4.3 与历代策略</title>
 <link rel="stylesheet" href="theme.css"><style>.grid{grid-template-columns:repeat(4,1fr)}.item b{font:600 clamp(23px,3vw,36px) system-ui}.item small{margin:0 0 6px}h2{font-size:21px;margin:0}#chart,#detail{height:320px}@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}article,.item{padding:12px}#chart{height:280px}}</style>
-<main><header><strong>FIXED 10   /   V5</strong><a href="https://github.com/zhangqingyue127/rl-stock-replay">GitHub ↗</a></header>
-<h1>强化学习选股 · 交易回放</h1><p>回放固定策略的逐日净值与模拟成交。切换视图查看回撤，或检查每日持仓数量。</p><header><span id="period"></span><select id="scope" aria-label="切换分析视图"></select></header>
-<section class="grid" id="stats"></section><article><h2 id="headline"></h2><div id="chart"></div></article>
-<article><h2 id="sub"></h2><div id="detail"></div><p>来源为 v5 fixed10 交接验证中的 nav.csv 和 trades.csv。仅验证 2025 年 1 月短窗执行，未重新训练，不能据此推断长期样本外收益。</p></article><footer>历史研究快照 · 仅供方法展示</footer></main>
-<script src="echarts.min.js"></script><script src="data.js"></script><script src="panel.js"></script></html>
+<main><header><strong>STRATEGY LAB　/　2026.09</strong><a href="https://github.com/zhangqingyue127/rl-stock-replay">GitHub ↗</a></header>
+<h1>强化学习选股 · V4.3 与历代策略</h1><p>2026 年 9 月 8 日冻结对照。七版使用相同的时点数据、交易成本、满仓约束和 T+1 执行规则。选择一个版本，与 V4.3 比较净值和回撤。</p><header><span id="period"></span><label>对照版本　<select id="scope"></select></label></header>
+<section class="grid" id="stats"></section><article><h2>累计净值</h2><div id="chart"></div><h2>回撤 (%)</h2><div id="detail"></div></article>
+<article><h2>七版同窗表现</h2><table><thead><tr><th>版本</th><th>年化收益</th><th>最大回撤</th><th>夏普</th><th>交易笔数</th><th>期末净值</th></tr></thead><tbody id="rows"></tbody></table><p>本窗口已用于历史研究和选型。V4.3 为 8a6d439fdac432e8，回放已保存结果，当前行情文件哈希不符，未重新训练或复跑。</p></article>
+<article><h2>V5 在另一份审计中的表现</h2><p>截至 2026 年 8 月 24 日的 V5 审计中，fixed10 年化 36.65%，最大回撤 −10.25%。该表的 V4.3 对照是 b2fa8cca，年化 32.33%，最大回撤 −11.26%。策略编号与上图不同，不能据此给两个实验做统一排名。</p></article>
+<footer>历史模拟表现仅用于研究展示</footer></main><script src="echarts.min.js"></script><script src="data.js"></script><script src="panel.js"></script></html>
